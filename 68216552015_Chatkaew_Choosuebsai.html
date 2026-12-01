@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก</title>
+</head>
+<body>
+    <h1>ลงทะเบียนด้วย Provider ID</h1>
+    <form>
+        <fieldset>
+       <p>
+        <label for="name">ชื่อ</label>
+      <input type="text" id="name" name="name">
+       </p>
+
+    <p>
+      <label for="surname">นามสกุล</label><br>
+      <input type="text" id="surname" name="surname">
+    </p>
+
+    <p>
+      <label for="age">อายุ</label><br>
+      <input type="number" id="age" name="age">
+    </p>
+
+    <p>
+        <label for="nationality">สัญชาติ</label><br>
+        <select name="nationality" id="nationality" name="nationality">
+        <option value="Thai">ไทย</option>
+        <option value="other">อื่นๆ</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="id_card">เลขประจำตัวประชาชน</label><br>
+      <input type="text" id="id_card" name="id_card" maxlength="13">
+    </p>
+    
+    <p>
+        <label for="license">เลขใบอนุญาตประกอบวิชาชีพ</label><br>
+        <input type="text" id="license" name="license"> 
+    </p>
+
+    <p>
+        <label for="house_num">ที่อยู่ เลขที่</label><br>
+        <input type="text">
+    </p>
+
+    <p>
+        <label for="house">หมู่บ้าน/อาคาร</label><br>
+        <input type="text" >
+    </p>
+
+    <p>
+        <label for="moo">หมู่</label><br>
+        <input type="text" >
+    </p>
+
+    <p>
+        <label for="soi">ตรอก/ซอย</label><br>
+        <input type="text" >
+    </p>
+
+    <p>
+        <label for="road">ถนน</label><br>
+        <input type="text" >
+    </p>
+    
+    <p>
+        <label for="country">จังหวัด</label><br>
+        <select name="country">
+        <option value="select">กรุณาเลือก</option>
+        <option value="Bangkok">กรุงเทพ</option>
+        <option value="Nakhon Pathom">นครปฐม</option>
+        <option value="other">อื่นๆ</option>
+        </select>
+    </p>
+    <p>
+        <label for="district">อำเภอ/เขต</label><br>
+        <select name="district">
+        <option value="select">กรุณาเลือก</option>
+        <option value="Bangkae">บางแค</option>
+        <option value="Kamphaeg saen">กำแพงแสน</option>
+        <option value="other">อื่นๆ</option>
+        </select>
+    </p>
+    <p>
+        <label for="districtt">ตำบล/แขวง</label><br>
+        <select name="districtt">
+        <option value="select">กรุณาเลือก</option>
+        <option value="Bangkaem">บางแขม</option>
+        <option value="Wang Taku">วังตะกู</option>
+        <option value="other">อื่นๆ</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="zipcode">รหัสไปรษณีย์</label><br>
+        <input type="text" id="zipcode" name="zipcode">
+    </p>
+
+    <p>
+        <label for="phone">เบอร์โทรศัพท์</label><br>
+        <input type="tel" id="phone" name="phone">
+    </p>
+    <p>
+        <label for="email">อีเมล</label><br>
+        <input type="email" id="email" name="email">
+    </p>
+    <p>
+        <label for="role">มีหน้าที่</label><br>
+        <select id="role" name="role">
+        <option value="">กรุณาเลือก</option>
+        <option value="pharmacist">เภสัชกร</option>
+        <option value="doctor">แพทย์</option>
+        <option value="nurse">พยาบาล</option>
+        <option value="staff">เจ้าหน้าที่</option>
+    </select>
+    </p>
+     <label>ประเภท</label><br>
+    <input type="radio" id="drugstore">
+    <label for="drugstore">ร้านยา</label>
+    <input type="radio" id="clinic">
+    <label for="clinic">คลินิก</label>
+    <input type="radio" id="hospital">
+    <label for="hospital">โรงพยาบาล/หน่วยงานภาครัฐ</label>
+    <input type="radio" id="private">
+    <label for="private">หน่วยงานเอกชน/อื่นๆ</label><br>
+    <input type="radio" id="type-central">
+    <label for="central">หน่วยงานกลาง (ภายใต้กระทรวงสาธารณสุข)</label>
+    <input type="radio" id="lab">
+    <label for="lab">คลินิกแล็บ</label>
+    <input type="radio" id="dental">
+    <label for="dental">คลินิกทันตกรรม</label>
+
+    <p>
+        <label for="service">ประเภทหน่วยบริการ</label><br>
+        <select id="service">
+        <option value="">กรุณาเลือก</option>
+        <option value="primary">ปฐมภูมิ</option>
+        <option value="other">อื่นๆ</option>
+    </p>
+
+
+  </fieldset>
+</form>\
